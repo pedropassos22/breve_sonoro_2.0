@@ -1,0 +1,7 @@
+RewriteEngine On
+
+# Se já estiver dentro da pasta public, não reescrever
+RewriteCond %{REQUEST_URI} !^/public/
+
+# Redireciona tudo para public
+RewriteRule ^(.*)$ public/$1 [L]
